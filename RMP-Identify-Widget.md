@@ -2,7 +2,7 @@ The RMP Identify widget is designed to display a subset the of the RMP data avai
 
 **Installation/Setup**
 
-The widget needs to be configured prior to usage but, prior to configuration, the RMP map service needs to be added to the map.  Add <insert geoplatform url here> to the WAB map.  Download a copy of this widget from <a target="_blank" href="https://github.com/USEPA/R9-Widgets/releases/tag/RMP_v1">releases</a>.  Place the widget in the `\client\stemapp\widgets` folder of the Developer Edition of the ESRI WAB.  Navigate to the Widget tab of the Web AppBuilder configuration tool for the WebApp you would like to deploy it to.   Add the widget and configure it.  Set the Facility Layer to the All Facilities layer of the RMP service and set the Status Layer to the Admin Refresh Info layer of the RMP service.  Your configuration page should look similar to this:
+The widget needs to be configured prior to usage but, prior to configuration, the RMP map service needs to be added to the map.  Add <insert geoplatform url here> to the WAB map.  Download a copy of this widget from <a href="https://github.com/USEPA/R9-Widgets/releases/tag/RMP_v1">releases</a>.  Place the widget in the `\client\stemapp\widgets` folder of the Developer Edition of the ESRI WAB.  Navigate to the Widget tab of the Web AppBuilder configuration tool for the WebApp you would like to deploy it to.   Add the widget and configure it.  Set the Facility Layer to the All Facilities layer of the RMP service and set the Status Layer to the Admin Refresh Info layer of the RMP service.  Your configuration page should look similar to this:
 
 <a target="_blank" href="rmp-config.png">[[rmp-config.png]]</a>
 
