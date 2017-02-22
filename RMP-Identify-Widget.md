@@ -12,4 +12,4 @@ Click OK, save the configuration and the widget should be ready for use.
 
 To use the widget turn on the RMP layer group (make sure at least one layer inside the RMP group is also on).  Open the RMP Identify widget and click on one of the facilities.  The widget will either show you a list of facilities if there are several in the nearby area or show you a list of RMPs submitted by that facility.  If there is only one RMP for the selected facility it will take you directly to the information available for that facility. 
 
-Please contact Travis Bock (tbock@innovateteam.com), contractor to R9 GIS Center,  with any questions or issues.  Additionally, you can contact Cheryl Henley (chenley@epa.gov) GIS Coordinator R9 GIS Center.
+Please contact Travis Bock (tbock@innovateteam.com), contractor to R9 GIS Center,  with any questions or issues.  Additionally, you can contact Cheryl Henley (chenley@epa.gov), GIS Coordinator, R9 GIS Center.
