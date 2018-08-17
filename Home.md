@@ -1,3 +1,3 @@
 Welcome to the R9-Widgets wiki!
 
-Select a widget from the menu on the right to learn more.
+Please refer to individual readmes for information about a specific widget.
